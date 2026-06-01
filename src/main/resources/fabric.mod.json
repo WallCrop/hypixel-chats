@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "customchat",
+	"version": "${version}",
+	"name": "Hypixel Chat Modes",
+	"description": "Quick chat mode switcher for Hypixel - easily switch between Normal, Party, and Guild chat with convenient buttons!",
+	"authors": [
+		"FourTerms2"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/customchat/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"custom.chat.Customchat"
+		],
+		"client": [
+			"custom.chat.client.CustomchatClient"
+		]
+	},
+	"mixins": [
+		"customchat.mixins.json",
+		{
+			"config": "customchat.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

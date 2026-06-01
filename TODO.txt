@@ -1,0 +1,1 @@
+make a hypixel mod that has custom buttons in chat that allows the user to click 3 buttons to switch from diffrient chat so normal chat, party chat and guildchat
